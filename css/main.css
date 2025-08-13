@@ -363,6 +363,10 @@ body {
     display: none;
 }
 
+.bg-mobile {
+   display: none;
+}
+
 @media (max-width: 1210px) {
     .hero-image {
         max-width: 500px !important;
@@ -411,5 +415,38 @@ body {
 
     .mobile-hero-section {
         display: block;
+    }
+
+    body {
+        background: linear-gradient(183.29deg, rgba(0, 0, 0, 0) 2.8%, #171717 44.53%);
+    }
+
+    .bg-mobile {
+        display: block;
+        width: 100%;
+        position: absolute;
+        height: 663px;
+    }
+
+    .mobile-hero-section {
+        position: relative;
+        z-index: 111;
+    }
+}
+
+@media (max-width: 420px) {
+    .mobile-main-title {
+        font-size: 30px;
+        line-height: 30px;
+    }
+
+    .bg-mobile {
+        height: 633px;
+    }
+}
+
+@media (max-width: 370px) {
+    .mobile-cta-button {
+        font-size: 18px;
     }
 }

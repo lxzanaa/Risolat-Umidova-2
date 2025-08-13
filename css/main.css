@@ -1,0 +1,414 @@
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('../img/bg.webp');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+}
+
+.hero-section {
+    padding: 155px 0;
+}
+
+.hero-container {
+    max-width: 1198px;
+    margin: 0 auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.date-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    border: 1px solid #FFFFFF;
+    border-radius: 9999px;
+    margin-bottom: 13px;
+}
+
+.date-icon {
+    width: 15px;
+    height: 15px;
+    background-color: #3DE604;
+    border-radius: 9999px;
+}
+
+.date-text {
+    color: white;
+    font-weight: 500;
+    font-size: 25px;
+}
+
+.subtitle {
+    color: white;
+    font-size: 20px;
+    font-family: "Inter", sans-serif;
+    margin-bottom: 14px;
+}
+
+.main-title {
+    color: white;
+    text-transform: uppercase;
+    font-size: 70px;
+    line-height: 70px;
+    font-weight: 700;
+    margin-bottom: 9px;
+    max-width: 562px;
+}
+
+.benefits-section {
+    padding: 20px 13px 25px;
+    border: 1px solid #5C5C5C;
+    background-color: #232222;
+    border-radius: 30px;
+    max-width: 466px;
+    width: 100%;
+    margin-bottom: 58px;
+}
+
+.benefits-intro {
+    color: white;
+    font-weight: 700;
+    font-size: 17px;
+    margin-bottom: 16px;
+}
+
+.benefits-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.benefit-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    font-size: 16px;
+}
+
+.benefit-icon {
+    display: flex;
+}
+
+.cta-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(90.14deg, #970101 0%, #ea2b2b 50%, #970101 100%);
+    box-shadow: 0px 7px 0px 0px #610a0a, 0px 15px 25px rgba(97, 10, 10, 0.3);
+    padding: 30px 41px;
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 9999px;
+    border: none;
+    outline: none;
+    color: white;
+    cursor: pointer;
+    transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateY(0px);
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-button:hover {
+    background: linear-gradient(90.14deg, #b50101 0%, #ff3333 50%, #b50101 100%);
+    box-shadow: 0px 9px 0px 0px #610a0a, 0px 20px 35px rgba(97, 10, 10, 0.4), 0px 0px 20px rgba(234, 43, 43, 0.3);
+    transform: translateY(-2px);
+}
+
+.cta-button:active {
+    background: linear-gradient(90.14deg, #7a0101 0%, #c22222 50%, #7a0101 100%);
+    box-shadow: 0px 2px 0px 0px #610a0a, 0px 5px 15px rgba(97, 10, 10, 0.2);
+    transform: translateY(5px);
+    transition: all 0.1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.cta-button:active::before {
+    width: 300px;
+    height: 300px;
+}
+
+.cta-button:focus-visible {
+    outline: 3px solid rgba(234, 43, 43, 0.5);
+    outline-offset: 4px;
+}
+
+.price-text {
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: 600;
+    color: white;
+    text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.price-text {
+    color: white;
+    text-transform: uppercase;
+    font-size: 50px;
+    line-height: 36px;
+    font-weight: 600;
+}
+
+.hero-image {
+    position: absolute;
+    object-fit: contain;
+    right: 0;
+    bottom: 0;
+}
+
+.mobile-hero-section {
+    padding-top: 27px;
+    text-align: center;
+}
+
+.mobile-container {
+    width: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.mobile-date-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 9px 48px;
+    border: 1px solid white;
+    border-radius: 9999px;
+    margin-bottom: 14px;
+}
+
+.mobile-date-icon {
+    width: 10px;
+    height: 10px;
+    background-color: #3DE604;
+    border-radius: 9999px;
+}
+
+.mobile-date-text {
+    color: white;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+.mobile-subtitle {
+    color: white;
+    font-size: 13px;
+    margin-bottom: 9px;
+}
+
+.mobile-main-title {
+    color: white;
+    font-size: 40px;
+    line-height: 40px;
+    font-family: "Alexandria", sans-serif;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.mobile-hero-image {
+    display: flex;
+    max-width: 280px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.mobile-cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(90deg, #deb67d 0%, #f7deb1 50%, #deb67d 100%);
+    box-shadow: 0px 7px 0px 0px #6c593e, 0px 15px 25px rgba(108, 89, 62, 0.3);
+    padding: 18px 33px;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 100%;
+    border-radius: 9999px;
+    border: none;
+    outline: none;
+    color: black;
+    cursor: pointer;
+    transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    transform: translateY(0px);
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 40px;
+}
+
+.mobile-cta-button:hover {
+    background: linear-gradient(90deg, #e5c088 0%, #f9e2b8 50%, #e5c088 100%);
+    box-shadow: 0px 9px 0px 0px #6c593e, 0px 20px 35px rgba(108, 89, 62, 0.4), 0px 0px 20px rgba(247, 222, 177, 0.3);
+    transform: translateY(-2px);
+}
+
+.mobile-cta-button:active {
+    background: linear-gradient(90deg, #d3a972 0%, #f5d8a5 50%, #d3a972 100%);
+    box-shadow: 0px 2px 0px 0px #6c593e, 0px 5px 15px rgba(108, 89, 62, 0.2);
+    transform: translateY(5px);
+    transition: all 0.1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.mobile-cta-button:active::before {
+    width: 300px;
+    height: 300px;
+}
+
+.mobile-cta-button:focus-visible {
+    outline: 3px solid rgba(247, 222, 177, 0.5);
+    outline-offset: 4px;
+}
+
+
+.mobile-free-badge {
+    position: relative;
+    color: white;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 36px;
+    max-width: 215px;
+    margin: 0 auto 40px;
+}
+
+.mobile-free-icon {
+    position: absolute;
+    left: 0;
+    bottom: 0px;
+}
+
+.mobile-countdown {
+    max-width: 295px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 15px 33px;
+    background-color: #262626;
+    border: 1px solid #727272;
+    border-radius: 20px;
+    margin-bottom: 24px;
+}
+
+.mobile-countdown-label {
+    color: white;
+    font-weight: 500;
+    font-size: 12px;
+}
+
+.mobile-countdown-timer {
+    color: white;
+    font-size: 20px;
+    line-height: 36px;
+    text-transform: uppercase;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+}
+
+.mobile-benefits-section {
+    padding: 15px 27px;
+    background-color: #262626;
+    border: 1px solid #727272;
+    border-radius: 20px;
+    margin-bottom: 28px;
+}
+
+.mobile-benefits-title {
+    color: white;
+    font-weight: 700;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.mobile-benefits-list {
+    list-style: none;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.mobile-benefit-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.mobile-benefit-icon {
+    display: flex;
+}
+
+.mobile-benefit-text {
+    color: white;
+    font-size: 14px;
+}
+
+.mobile-hero-section {
+    display: none;
+}
+
+@media (max-width: 1210px) {
+    .hero-image {
+        max-width: 500px !important;
+        width: 100%;
+    }
+
+    .hero-section {
+        padding: 100px 0;
+    }
+
+    .price-text {
+        font-size: 30px;
+        line-height: 30px;
+    }
+
+    .cta-button {
+        font-size: 24px;
+        padding: 20px 32px;
+    }
+}
+
+@media (max-width: 888px) {
+    .main-title {
+        font-size: 50px;
+        line-height: 50px;
+    }
+
+    .hero-image {
+        max-width: 400px !important;
+        width: 100%;
+    }
+
+    .date-text {
+        font-size: 20px;
+    }
+
+    .date-badge {
+        padding: 5px 20px;
+    }
+}
+
+@media (max-width: 796px) {
+    .hero-section {
+        display: none;
+    }
+
+    .mobile-hero-section {
+        display: block;
+    }
+}
